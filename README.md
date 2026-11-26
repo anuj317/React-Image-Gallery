@@ -4,7 +4,7 @@ A responsive and interactive Image Gallery built using **React.js, Axios, and Ta
 
 ## 📸 Project Preview
 
-![React Image Gallery Screenshot](./screenshot.png)
+![React Image Gallery Screenshot](./image.png)
 
 ## ✨ Features
 
