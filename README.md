@@ -1,16 +1,86 @@
-# React + Vite
+# 🖼️ React Image Gallery
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A responsive and interactive Image Gallery built using **React.js, Axios, and Tailwind CSS**. This project fetches images dynamically from the Lorem Picsum API and displays them in a clean gallery layout with pagination.
 
-Currently, two official plugins are available:
+## 📸 Project Preview
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+![React Image Gallery Screenshot](./screenshot.png)
 
-## React Compiler
+## ✨ Features
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- Fetch images dynamically using Axios API.
+- Display images using React's `map()` method.
+- Pagination with Previous and Next buttons.
+- Loading state while fetching images.
+- Error handling for API requests.
+- Responsive image gallery layout.
+- Smooth hover animations and effects.
+- Separate Pagination component using Props.
 
-## Expanding the ESLint configuration
+## 🛠️ Tech Stack
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+- **Frontend:** React.js
+- **Language:** JavaScript
+- **Styling:** Tailwind CSS
+- **API Handling:** Axios
+- **API:** Lorem Picsum
+
+## 🌐 API Used
+
+[Lorem Picsum](https://picsum.photos/)
+
+## 🚀 Getting Started
+
+Follow these steps to run the project locally.
+
+**1. Clone the repository**
+
+```bash
+git clone YOUR-REPOSITORY-URL
+```
+
+**2. Navigate to the project folder**
+
+```bash
+cd React-Image-Gallery
+```
+
+**3. Install dependencies**
+
+```bash
+npm install
+```
+
+**4. Start the development server**
+
+```bash
+npm run dev
+```
+
+## 📂 Project Structure
+
+```text
+React-Image-Gallery/
+│
+├── public/
+├── src/
+│   ├── components/
+│   │   └── Pagination.jsx
+│   ├── App.jsx
+│   ├── main.jsx
+│   └── index.css
+│
+├── index.html
+├── package.json
+└── README.md
+```
+
+## 👨‍💻 Author
+
+**Anuj Kumar**
+
+- GitHub: [Anuj Kumar](https://github.com/anuj317)
+
+---
+
+⭐ If you like this project, feel free to star the repository!
