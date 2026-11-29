@@ -2,10 +2,6 @@
 
 A responsive and interactive Image Gallery built using **React.js, Axios, and Tailwind CSS**. This project fetches images dynamically from the Lorem Picsum API and displays them in a clean gallery layout with pagination.
 
-## 📸 Project Preview
-
-![React Image Gallery Screenshot](./image.png)
-
 ## ✨ Features
 
 - Fetch images dynamically using Axios API.
